@@ -1,9 +1,27 @@
-<h2 align="center">Hi there 👋, I'm Omar Elsayed Abdelhamid</h2>
+<h1 align="center">Hi there 👋, I'm Omar Elsayed Abdelhamid</h1>
 <h3 align="center">Full-Stack Web Developer | PHP & Laravel Enthusiast</h3>
 
-<br>
+<p align="center">
+  <a href="https://www.linkedin.com/in/omar-goher?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:endfront356@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
-<h3 align="left">💻 Tech Stack & Skills:</h3>
+---
+
+### 🚀 About Me:
+- 🔭 I’m currently working on building scalable web applications using **Laravel & React**.
+- 🌱 I’m constantly learning and improving my skills in **Full-Stack Web Development**.
+- 👯 I’m looking to collaborate on **Open Source PHP & Laravel projects**.
+- 💬 Ask me about **PHP, Laravel, JavaScript, and RESTful APIs**.
+- 📫 How to reach me: **YOUR_EMAIL@gmail.com**
+
+---
+
+### 💻 Tech Stack & Skills:
 
 <p align="left">
   <!-- Front-End -->
@@ -15,17 +33,27 @@
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   
-  <br>
+  <br><br>
 
   <!-- Back-End & Databases -->
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 
-  <br>
+  <br><br>
 
   <!-- Tools -->
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+</p>
+
+---
+
+### 📊 GitHub Stats:
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Omar-Goher11&show_icons=true&theme=radial&hide_border=true" alt="Omar's GitHub Stats" />
+  <br><br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omar-Goher11&layout=compact&theme=radial&hide_border=true" alt="Most Used Languages" />
 </p>
