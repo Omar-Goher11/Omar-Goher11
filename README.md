@@ -17,7 +17,7 @@
 - 🌱 I’m constantly learning and improving my skills in **Full-Stack Web Development**.
 - 👯 I’m looking to collaborate on **Open Source PHP & Laravel projects**.
 - 💬 Ask me about **PHP, Laravel, JavaScript, and RESTful APIs**.
-- 📫 How to reach me: **YOUR_EMAIL@gmail.com**
+- 📫 How to reach me: **endfront356@gmail.com**
 
 ---
 
@@ -40,7 +40,7 @@
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 
-  <br><br>
+  <br>
 
   <!-- Tools -->
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
